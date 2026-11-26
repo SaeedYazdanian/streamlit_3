@@ -1,1 +1,1 @@
-pip install streamlit-pdf-viewer
+streamlit-pdf-viewer
